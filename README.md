@@ -1,8 +1,4 @@
-# restti777
-
-dev — moscow, utc+3
-
----
+![restti777 — dev, moscow](assets/header.svg)
 
 ```
 stack     java · python · javascript · typescript · html · css
@@ -14,3 +10,7 @@ flagship  Dusk VPN — built solo. paused. details confidential.
 ---
 
 > if you need something built — write the task. i'll tell you if i take it.
+
+---
+
+![snake](https://raw.githubusercontent.com/restti777/restti777/refs/heads/output/github-contribution-grid-snake.svg)
