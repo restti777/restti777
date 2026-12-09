@@ -26,11 +26,7 @@
 
 ###
 
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=restti777&theme=transparent&title_color=d96a3b&text_color=f2efe8&bg_color=0f0f0e&hide_border=true&locale=ru&layout=compact" alt="Языки по статистике" />
-
-###
-
-<img src="https://github-profile-trophy-tawny.vercel.app/?username=restti777&theme=gruvbox&no-frame=true&no-bg=true&margin-w=4" alt="Трофеи GitHub" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=restti777&theme=transparent&title_color=d96a3b&text_color=f2efe8&bg_color=0f0f0e&hide_border=true&locale=ru&layout=compact&custom_title=Языки" alt="Языки по статистике" />
 
 ###
 
