@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <rect width="1280" height="360" fill="#0f0f0e"/>
+  <rect x="80" y="72" width="64" height="6" fill="#d96a3b"/>
+  <text x="80" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="104" font-weight="700" fill="#f2efe8" letter-spacing="-2">restti777</text>
+  <text x="84" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" fill="#a8a49a" letter-spacing="4">dev — moscow · utc+3</text>
+  <rect x="80" y="296" width="1120" height="1" fill="#2a2724"/>
+  <text x="80" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#6f6a5e" letter-spacing="2">websites · bots · automation · parsing · llm</text>
+</svg>
